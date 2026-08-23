@@ -1,0 +1,50 @@
+CONDITIONS D'UTILISATION - NEXUS
+
+En installant Nexus, vous acceptez les conditions suivantes :
+
+1. DESCRIPTION DE L'APPLICATION
+
+Nexus est un navigateur de bureau intégrant un assistant IA destiné à
+faciliter la recherche d'emploi et la candidature en ligne (lecture de
+pages, remplissage de formulaires, navigation).
+
+2. FOURNISSEUR D'INTELLIGENCE ARTIFICIELLE
+
+Nexus fonctionne avec un fournisseur d'IA tiers de votre choix (Claude,
+GPT ou Gemini). Vous devez fournir votre propre clé API. Les messages
+envoyés au fournisseur choisi sont soumis aux conditions d'utilisation
+et à la politique de confidentialité de ce fournisseur.
+
+3. CONFIRMATION MANUELLE OBLIGATOIRE
+
+Nexus ne soumet jamais automatiquement une candidature ou un formulaire
+sensible sans votre confirmation explicite, affichée à chaque tentative
+d'envoi. Vous restez seul responsable des candidatures et actions que
+vous confirmez.
+
+4. RESPECT DES SITES TIERS
+
+Certains sites d'emploi interdisent l'automatisation de la candidature
+dans leurs propres conditions d'utilisation. Il vous appartient de
+vérifier et de respecter les conditions des sites que vous visitez.
+L'éditeur de Nexus ne peut être tenu responsable d'une utilisation
+contraire aux conditions d'un site tiers.
+
+5. DONNÉES LOCALES
+
+Vos données (profil, CV, historique, favoris, clés API) sont stockées
+localement sur votre appareil dans une base de données chiffrée. Elles
+ne sont transmises à aucun serveur, à l'exception des appels que vous
+initiez vers le fournisseur d'IA choisi.
+
+6. ABSENCE DE GARANTIE
+
+Nexus est fourni "en l'état", sans garantie d'aucune sorte, explicite
+ou implicite. L'éditeur ne saurait être tenu responsable des dommages
+directs ou indirects résultant de l'utilisation de l'application.
+
+7. ACCEPTATION
+
+En cochant la case ci-dessous et en poursuivant l'installation, vous
+déclarez avoir lu, compris et accepté l'ensemble des conditions
+énoncées dans ce document.

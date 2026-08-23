@@ -1,0 +1,32 @@
+appId: com.nexus.app
+productName: Nexus
+# better-sqlite3-multiple-ciphers ships prebuilt N-API binaries per
+# platform/arch (no per-Electron-version rebuild needed, and node-gyp can't
+# cross-compile native modules anyway) - skip electron-builder's automatic
+# native rebuild entirely.
+npmRebuild: false
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**/*
+publish:
+  provider: github
+  owner: theb20
+  repo: nexus
+win:
+  target:
+    - nsis
+    - portable
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  license: build/license.txt
+  include: build/installer.nsh
+mac:
+  target:
+    - dmg
+  category: public.app-category.productivity
+dmg:
+  license: build/license.txt
