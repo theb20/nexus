@@ -22,3 +22,10 @@ Les exécutables Windows sont générés dans `dist/` (`Nexus Setup <version>.ex
 Au premier lancement, ouvrez le panneau **Paramètres** pour choisir un fournisseur IA (Claude, GPT ou Gemini) et renseigner votre clé API. Renseignez ensuite votre profil dans l'onglet **Profil** (coordonnées, expériences, CV, notes).
 
 Les clés API et les données de profil sont chiffrées au repos via `safeStorage` d'Electron (DPAPI sur Windows) et ne quittent jamais votre machine, hormis les appels directs vers l'API du fournisseur IA choisi.
+
+
+cd /Users/frederickahobaut/App/nexus
+git add -A
+git commit -m "v1.0.1"
+git push
+GH_TOKEN=$(gh auth token) npm run release:win

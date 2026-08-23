@@ -11,9 +11,9 @@
     "build": "electron-vite build",
     "start": "electron-vite preview",
     "typecheck": "tsc --build --emitDeclarationOnly false --noEmit",
-    "build:win": "electron-vite build && electron-builder --win",
+    "build:win": "electron-vite build && electron-builder --win --x64",
     "build:mac": "electron-vite build && electron-builder --mac",
-    "release:win": "electron-vite build && electron-builder --win --publish always"
+    "release:win": "electron-vite build && electron-builder --win --x64 --publish always"
   },
   "devDependencies": {
     "@types/node": "^26.2.0",
